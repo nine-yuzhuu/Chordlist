@@ -206,7 +206,7 @@ private fun OnboardingPageLayout(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(10.dp),
                             ) {
-                                welcomeContent(Modifier.size(24.dp))
+                                ChordlistMark()
                                 Text(stringResource(Res.string.app_name), style = MaterialTheme.typography.titleMedium)
                                 Spacer(Modifier.weight(1f))
                                 IconButton(onClick = { onPausedChange(!paused) }, shapes = IconButtonDefaults.shapes()) {
@@ -328,7 +328,7 @@ private fun OnboardingPageLayout(
 @Composable
 private fun PrivacyLink() {
     val uriHandler = LocalUriHandler.current
-    val privacyUrl = "https://metrolist.cc/privacy"
+    val privacyUrl = "https://github.com/nine-yuzhuu/Chordlist#privacy"
     var openFailed by remember { mutableStateOf(false) }
     Column {
         TextButton(
@@ -437,5 +437,22 @@ private fun WelcomeBackdrop(
             drawPath(path, accent.copy(alpha = 0.06f))
             drawPath(path, outline, style = Stroke(1.5.dp.toPx() / diameter))
         }
+    }
+}
+
+@androidx.compose.runtime.Composable
+private fun ChordlistMark() {
+    androidx.compose.foundation.layout.Box(
+        modifier = Modifier
+            .size(28.dp)
+            .background(
+                androidx.compose.ui.graphics.Brush.linearGradient(
+                    listOf(Color(0xFF7C3AED), Color(0xFF2563EB)),
+                ),
+                androidx.compose.foundation.shape.RoundedCornerShape(9.dp),
+            ),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text("C", color = Color.White, style = MaterialTheme.typography.titleSmall)
     }
 }
