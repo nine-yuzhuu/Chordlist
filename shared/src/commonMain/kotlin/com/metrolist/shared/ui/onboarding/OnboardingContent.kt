@@ -409,6 +409,7 @@ private fun WelcomeBackdrop(
     val outline = MaterialTheme.colorScheme.outlineVariant
     val accent = MaterialTheme.colorScheme.primary
     val surface = MaterialTheme.colorScheme.surface
+    val tertiary = MaterialTheme.colorScheme.tertiary
     LaunchedEffect(motionEnabled, paused) {
         if (motionEnabled) {
             motion.animateTo(0f, tween((9000 * motion.value).toInt(), easing = FastOutSlowInEasing))
@@ -434,8 +435,9 @@ private fun WelcomeBackdrop(
             rotate(progress * 45f, pivot = Offset(0.5f, 0.5f))
         }) {
             drawPath(path, surface)
-            drawPath(path, accent.copy(alpha = 0.06f))
-            drawPath(path, outline, style = Stroke(1.5.dp.toPx() / diameter))
+            drawPath(path, androidx.compose.ui.graphics.Brush.linearGradient(listOf(accent.copy(alpha = 0.36f), tertiary.copy(alpha = 0.12f)), start = Offset(0f, 0f), end = Offset(1f, 1f)))
+            drawPath(path, androidx.compose.ui.graphics.Brush.verticalGradient(listOf(Color.White.copy(alpha = 0.22f), Color.Transparent), startY = 0f, endY = 0.55f))
+            drawPath(path, androidx.compose.ui.graphics.Brush.linearGradient(listOf(Color.White.copy(alpha = 0.65f), accent.copy(alpha = 0.12f)), start = Offset(0f, 0f), end = Offset(1f, 1f)), style = Stroke(2.dp.toPx() / diameter))
         }
     }
 }
