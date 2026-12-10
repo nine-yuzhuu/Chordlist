@@ -207,10 +207,11 @@ fun ExpressiveMiniPlayer(
         onClick = onExpand,
         cornerRadius = ExpressiveMiniPlayerCornerRadius,
         expressive = true,
-        color = containerColor,
+        color = containerColor.copy(alpha = 0.74f),
+        border = com.metrolist.shared.ui.components.GlossyRimBorder,
         elevation = 3.dp,
     ) {
-        BoxWithConstraints(Modifier.fillMaxWidth().padding(start = 10.dp, end = 12.dp)) {
+        BoxWithConstraints(Modifier.fillMaxWidth().background(com.metrolist.shared.ui.components.GlossySheen).padding(start = 10.dp, end = 12.dp)) {
             val controlsMaxWidth = maxWidth * 0.5f
             Row(
                 modifier = Modifier.fillMaxWidth().height(ExpressiveMiniPlayerHeight),

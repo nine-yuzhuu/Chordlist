@@ -705,7 +705,7 @@ private fun <T> SlimNavigationBarContent(
     ShortNavigationBar(
         modifier =
             Modifier
-                .background(containerColor)
+                .background(containerColor).background(com.metrolist.shared.ui.components.GlossySheen)
                 .windowInsetsPadding(ShortNavigationBarDefaults.windowInsets)
                 .height(56.dp),
         containerColor = containerColor,
