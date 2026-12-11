@@ -5,7 +5,7 @@ import androidx.compose.runtime.compositionLocalOf
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Shape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import dev.chrisbanes.haze.HazeInput
 import dev.chrisbanes.haze.HazeState
 import dev.chrisbanes.haze.glass.GlassStyle
@@ -21,7 +21,7 @@ internal fun glassSourceModifier(): Modifier {
 }
 
 @Composable
-internal fun glassSurfaceModifier(glassShape: Shape, glassTint: Color): Modifier {
+internal fun glassSurfaceModifier(glassShape: RoundedCornerShape, glassTint: Color): Modifier {
     val state = LocalGlassHaze.current ?: return Modifier
     val style = remember(glassShape, glassTint) {
         GlassStyle.regular.then {
