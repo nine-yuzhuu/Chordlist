@@ -119,9 +119,9 @@ private fun <T> FloatingNavigationBar(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Surface(
-            modifier = Modifier.wrapContentWidth().height(FloatingBarHeight),
+            modifier = Modifier.wrapContentWidth().height(FloatingBarHeight).then(com.metrolist.shared.ui.components.glassSurfaceModifier(androidx.compose.foundation.shape.CircleShape, androidx.compose.ui.graphics.Color.White.copy(alpha = 0.08f))),
             shape = CircleShape,
-            color = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.78f),
+            color = MaterialTheme.colorScheme.surfaceContainer.copy(alpha = 0.30f),
             border = com.metrolist.shared.ui.components.GlossyRimBorder,
             contentColor = MaterialTheme.colorScheme.onSurface,
             shadowElevation = FloatingBarShadow,

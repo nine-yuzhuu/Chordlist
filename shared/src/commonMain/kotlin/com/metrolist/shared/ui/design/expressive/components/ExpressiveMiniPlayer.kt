@@ -165,7 +165,7 @@ fun ExpressiveMiniPlayer(
                     } else {
                         false
                     }
-                }.height(ExpressiveMiniPlayerHeight)
+                }.height(ExpressiveMiniPlayerHeight).then(com.metrolist.shared.ui.components.glassSurfaceModifier(androidx.compose.foundation.shape.RoundedCornerShape(ExpressiveMiniPlayerCornerRadius), androidx.compose.ui.graphics.Color.White.copy(alpha = 0.10f)))
                 .graphicsLayer {
                     translationX = dragOffsetX
                     alpha = if (isVisible) 1f else 0f
@@ -207,7 +207,7 @@ fun ExpressiveMiniPlayer(
         onClick = onExpand,
         cornerRadius = ExpressiveMiniPlayerCornerRadius,
         expressive = true,
-        color = containerColor.copy(alpha = 0.74f),
+        color = containerColor.copy(alpha = 0.30f),
         border = com.metrolist.shared.ui.components.GlossyRimBorder,
         elevation = 3.dp,
     ) {
