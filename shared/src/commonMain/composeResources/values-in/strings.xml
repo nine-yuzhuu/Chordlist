@@ -27,7 +27,7 @@
     <string name="most_viewed_videos">Video musik paling ditonton</string>
     <string name="search">Cari</string>
     <string name="search_library">Cari di koleksi Anda</string>
-    <string name="filter_library">Koleksi</string>
+    <string name="filter_library">Pustaka</string>
     <string name="filter_downloaded">Diunduh</string>
     <string name="filter_all">Semua</string>
     <string name="filter_videos">Video</string>
@@ -1102,7 +1102,7 @@
     <string name="canvas_content_order">Urutan konten kanvas</string>
     <string name="canvas_content_order_desc">Pilih sumber artwork animasi mana yang aplikasi coba terlebih dahulu</string>
     <string name="logout">Keluar</string>
-    <string name="library">Koleksi</string>
+    <string name="library">Pustaka</string>
     <string name="lyrics">Lirik</string>
     <string name="error">Kesalahan</string>
     <string name="start">Mulai</string>
@@ -1216,7 +1216,7 @@
     <string name="menu_show_lyrics">Tampilkan lirik</string>
     <string name="menu_hide_lyrics">Sembunyikan lirik</string>
     <string name="menu_fullscreen_player">Pemutar layar penuh</string>
-    <string name="menu_library">Koleksi</string>
+    <string name="menu_library">Pustaka</string>
     <string name="menu_enter_full_screen">Masuk layar penuh</string>
     <string name="menu_exit_full_screen">Keluar layar penuh</string>
     <string name="menu_minimize">Ciutkan</string>

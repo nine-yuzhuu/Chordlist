@@ -324,8 +324,8 @@ fun ExpressiveMiniPlayer(
                                     ExpressiveMiniButton(
                                         icon = MetrolistIcons.Rounded.SkipPrevious,
                                         description = stringResource(Res.string.previous),
-                                        background = scheme.onPrimary,
-                                        tint = scheme.primary,
+                                        background = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.16f),
+                                        tint = androidx.compose.ui.graphics.Color.White,
                                         enabled = canSkipPrevious,
                                         onClick = onSkipPrevious,
                                     )
@@ -337,8 +337,8 @@ fun ExpressiveMiniPlayer(
                                             playbackActionIcon
                                                 ?: if (isPlaying) MetrolistIcons.Rounded.Pause else MetrolistIcons.Rounded.PlayArrow,
                                         description = playLabel,
-                                        background = scheme.primary,
-                                        tint = scheme.onPrimary,
+                                        background = androidx.compose.ui.graphics.Color.White,
+                                        tint = androidx.compose.ui.graphics.Color.Black,
                                         enabled = playbackEnabled,
                                         onClick = onTogglePlay,
                                     )
@@ -348,8 +348,8 @@ fun ExpressiveMiniPlayer(
                                     ExpressiveMiniButton(
                                         icon = MetrolistIcons.Rounded.SkipNext,
                                         description = stringResource(Res.string.next),
-                                        background = scheme.onPrimary,
-                                        tint = scheme.primary,
+                                        background = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.16f),
+                                        tint = androidx.compose.ui.graphics.Color.White,
                                         enabled = canSkipNext,
                                         onClick = onSkipNext,
                                     )
@@ -359,8 +359,8 @@ fun ExpressiveMiniPlayer(
                                     ExpressiveMiniButton(
                                         icon = MetrolistIcons.AutoMirrored.Outlined.PlaylistAdd,
                                         description = stringResource(Res.string.add_to_playlist),
-                                        background = scheme.onPrimary,
-                                        tint = scheme.primary,
+                                        background = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.16f),
+                                        tint = androidx.compose.ui.graphics.Color.White,
                                         enabled = onAddToPlaylist != null,
                                         onClick = {
                                             haptics.perform(HapticEvent.PRESS)
@@ -385,8 +385,8 @@ fun ExpressiveMiniPlayer(
                                                     Res.string.mini_player_subscribe_artist
                                                 },
                                             ),
-                                        background = scheme.onPrimary,
-                                        tint = scheme.primary,
+                                        background = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.16f),
+                                        tint = androidx.compose.ui.graphics.Color.White,
                                         enabled = onSubscribeToggle != null,
                                         onClick = {
                                             haptics.toggle(!isArtistSubscribed)
@@ -402,7 +402,7 @@ fun ExpressiveMiniPlayer(
                                             stringResource(
                                                 if (isLiked) Res.string.remove_from_favorites else Res.string.add_to_favorites,
                                             ),
-                                        background = scheme.onPrimary,
+                                        background = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.16f),
                                         tint = if (isLiked) scheme.error else scheme.primary,
                                         enabled = onLike != null,
                                         onClick = {

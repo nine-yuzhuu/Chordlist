@@ -1114,7 +1114,8 @@ private fun HomeListShelf(
         modifier = Modifier.fillMaxWidth().padding(horizontal = if (isWide) 24.dp else 16.dp),
         verticalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 4.dp),
     ) {
-        shelf.items.forEach { item ->
+        shelf.items.forEachIndexed { index, item ->
+            if (index > 0) androidx.compose.material3.HorizontalDivider(modifier = Modifier.padding(start = 76.dp, end = 44.dp), color = androidx.compose.ui.graphics.Color.White.copy(alpha = 0.08f))
             HomeListItem(
                 item,
                 onItemClick,
